@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "2611.40840",
+    "title": "Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input",
+    "authors": [
+      "Maja Jønck Hjuler",
+      "Tuyet Katie Nhi Tran",
+      "Laurianne Sitbon"
+    ],
+    "year": 2026,
+    "date": "2026-11-30",
+    "category": "speech",
+    "alias": null,
+    "blurb": "With the rapid advancement of Large Language Models (LLMs), LLM-generated text is increasingly being used as input for speech synthesis, yet little is known about its listenability compared to other linguistic registers.",
+    "tags": [
+      "LLM",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "With the rapid advancement of Large Language Models (LLMs), LLM-generated text is increasingly being used as input for speech synthesis, yet little is known about its listenability compared to other linguistic registers. This paper presents a preliminary study of listenability across conversational, formal written, simplified written, and LLM-generated registers in terms of listener effort and comprehension during synthesized delivery. An experiment with 47 participants measured subjective mental effort, cognitive load, and cued recall in a within subjects design. Register characteristics were examined through readability metrics and Biber's Multi-Dimensional Analysis. Our findings indicate higher listenability for synthesized speech from written sources compared to radio transcripts, demonstrating the intricacies of language and register. Furthermore, LLM-generated text was as listenable as Wikipedia-sourced text, supporting its suitability in synthetic speech applications.",
+    "score": 19,
+    "matched": [
+      "text-to-speech",
+      "speech synthesis",
+      "speech",
+      "-analysis",
+      "-metrics"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": "10.21437/interspeech.2026-894",
+    "venue": "Interspeech (USB)",
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CL",
+      "cs.HC"
+    ],
+    "status": "pending",
+    "published_date": "2026-09-27",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.40630",
+    "title": "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation",
+    "authors": [
+      "Saksham Singh Kushwaha",
+      "Kazuki Shimada",
+      "Koichi Saito",
+      "Takashi Shibuya",
+      "Yapeng Tian",
+      "Yuki Mitsufuji"
+    ],
+    "year": 2026,
+    "date": "2026-11-30",
+    "category": "vta",
+    "alias": null,
+    "blurb": "Rapid growth in augmented and virtual reality applications has increased the focus on video-to-spatial audio generation, which conveys immersive cues about objects and their positions in space.",
+    "tags": [
+      "audio-visual",
+      "benchmark",
+      "dataset"
+    ],
+    "code": null,
+    "abstract": "Rapid growth in augmented and virtual reality applications has increased the focus on video-to-spatial audio generation, which conveys immersive cues about objects and their positions in space. However, evaluation efforts remain mono-centric and operate at the global-scene level rather than on individual sources. We introduce V2SA-Bench, a source-aware benchmark for video-to-spatial audio models, built on a human-annotated dataset of 1,274 videos across perspective and 360° videos, focusing on stereo and binaural audio and extending to first-order ambisonics. We define five evaluation dimensions, i.e., semantics, temporal, spatial, acoustics, and perceptual quality, with 12 fine-grained, reference-free, source-aware metrics that we show align well with human judgment. Across 13 baselines, we find that models are strongly center-biased, that spatial alignment is the largest bottleneck, and that performance drops from single to multiple sources. We further find that verifying source presence is essential and that higher perceptual quality does not imply better audio-visual alignment. We hope V2SA-Bench and its interpretable, source-aware metrics offer actionable directions for improving spatial audio generation. We will release our code and benchmark to facilitate future research.",
+    "score": 16,
+    "matched": [
+      "video-to-audio",
+      "-benchmark",
+      "-evaluation",
+      "-metrics"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": 0,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.CV"
+    ],
+    "status": "pending",
+    "published_date": "2026-11-30",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.38394",
+    "title": "Text-to-Music Models for Chiptune Video Game Music Generation",
+    "authors": [
+      "Igor Mattos dos Santos Varejão",
+      "Felipe Ferreira Marra",
+      "João Carlos Santana Silveira",
+      "Lucas Nascimento Ferreira"
+    ],
+    "year": 2026,
+    "date": "2026-11-28",
+    "category": "music",
+    "alias": null,
+    "blurb": "Modern text-to-music (T2M) models can generate music across different genres, but few have been explored for video game music.",
+    "tags": [
+      "autoregressive",
+      "transformer",
+      "neural codec",
+      "music"
+    ],
+    "code": null,
+    "abstract": "Modern text-to-music (T2M) models can generate music across different genres, but few have been explored for video game music. In this paper, we investigate autoregressive T2M models for Nintendo Entertainment System (NES) music, as the NES provides a standardized video game music space where all pieces are composed for four synthesizers. NES music is accessible in multiple representations: audio signal, MIDI, and synth machine code (NLM). Thus, we propose three transformer models with a shared architecture: an audio model and two symbolic models for MIDI and NLM. To support our audio model, we first evaluate EnCodec and DAC as neural audio codecs for NES music. While DAC outperforms EnCodec, both codecs perform worse on NES music than on general non-chiptune music (MTG-Jamendo). Using DAC as the neural codec for the audio model, we compare our three models against a MusicGen baseline. Results show that all of them outperform the baseline, and that the symbolic models outperform the audio-based one, even when it is pre-trained on MTG-Jamendo, suggesting that state-of-the-art neural codecs struggle to reconstruct chiptune video game music.",
+    "score": 19,
+    "matched": [
+      "text-to-music",
+      "music generation",
+      "MIDI",
+      "music",
+      "-evaluation",
+      "-investigation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": 0,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.LG"
+    ],
+    "status": "pending",
+    "published_date": "2026-11-28",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.38447",
+    "title": "CaDiS: Causal Diffusion Transformer for Streaming Speech Generation",
+    "authors": [
+      "Baotong Tian",
+      "Ke Chen",
+      "Yunyun Wang",
+      "Haonan Chen",
+      "Zeyu Jin"
+    ],
+    "year": 2026,
+    "date": "2026-11-28",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Diffusion and flow-matching models have advanced high-fidelity speech generation. However, their bidirectional attention requires generating a full utterance before playback, and iterative sampling adds further delay.",
+    "tags": [
+      "diffusion",
+      "autoregressive",
+      "transformer",
+      "streaming"
+    ],
+    "code": null,
+    "abstract": "Diffusion and flow-matching models have advanced high-fidelity speech generation. However, their bidirectional attention requires generating a full utterance before playback, and iterative sampling adds further delay. Most streaming systems therefore rely on autoregressive generators and use diffusion only for acoustic decoding. In this paper, we ask instead whether a pretrained offline diffusion model can generate speech chunk by chunk in real time. We present CaDiS, an offline-to-streaming framework built on a causal diffusion transformer that decouples the architectural and acceleration challenges into a three-stage recipe: autoregressive diffusion adaptation finetunes the bidirectional model with block-causal attention to generate each chunk from past speech alone; causal consistency distillation reduces sampling to four steps; and distribution matching refinement restores teacher-level quality. We adapt CaDiS to two streaming tasks, text-to-speech (TTS) and voice conversion (VC), with dedicated task-specific efforts: a normalized positional encoding for asynchronously aligned text in TTS, and content-vector distillation plus reference-anchored positional re-encoding to address the voice consistency and artifact challenges in VC. We evaluate CaDiS on objective and subjective metrics across natural human and expressive anime voices. CaDiS preserves offline-teacher quality while streaming: its TTS model attains a 286 ms first-packet latency and 0.31 real-time factor on an A100 GPU, while its VC model achieves the best intelligibility and perceptual quality among streaming baselines with no look-ahead. Moreover, CaDiS attains among the best overall streaming efficiency profiles, demonstrating the potential of diffusion speech generators in streaming scenarios.",
+    "score": 13,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "voice conversion",
+      "speech generation",
+      "speech",
+      "-evaluation",
+      "-metrics"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": 0,
+    "arxiv_categories": [
+      "eess.AS",
+      "cs.SD"
+    ],
+    "status": "pending",
+    "published_date": "2026-11-28",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.37719",
+    "title": "MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption",
+    "authors": [
+      "Fan Wang",
+      "Yutang Feng",
+      "Jiatao Chen",
+      "Shun Lei",
+      "Jiehui Luo",
+      "Mingyu Zhao",
+      "Dapeng Wu",
+      "Zijian Lin",
+      "Jinchao Zhang",
+      "Zhiyong Wu"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "category": "music",
+    "alias": null,
+    "blurb": "Controllable song generation requires specifying not only a song's overall characteristics, but also how they evolve over time.",
+    "tags": [
+      "autoregressive",
+      "controllable"
+    ],
+    "code": null,
+    "abstract": "Controllable song generation requires specifying not only a song's overall characteristics, but also how they evolve over time. A single long caption offers a natural way to express this evolution by organizing global characteristics and ordered section-level descriptions into one structured temporal specification. Yet such a description does not by itself ensure reliable temporal control: during autoregressive generation, the model can access conditions from different sections, leading to temporal condition misrouting. Motivated by this observation, we propose MusicSTAR, a structure-aware framework for temporal attention routing from a single long caption. MusicSTAR factorizes section-level conditions and dynamically routes attention to the relevant section while preserving access to acoustic history, with a temporal scheduler adaptively controlling transitions between successive conditions without explicit timestamps or durations. We further introduce local-to-global preference optimization, progressing from section-level controllability to whole-song musicality. Experiments show that MusicSTAR substantially improves fine-grained temporal instruction following while maintaining strong overall song quality, demonstrating that effective temporal control depends not only on what is specified, but also on how that information is accessed during generation.",
+    "score": 18,
+    "matched": [
+      "song generation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": 0,
+    "arxiv_categories": [
+      "cs.SD"
+    ],
+    "status": "pending",
+    "published_date": "2026-11-27",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.37668",
+    "title": "SongSculpt: Plan-Conditioned Fine-Grained Song Generation via Structured Temporal Planning",
+    "authors": [
+      "Fan Wang",
+      "Yutang Feng",
+      "Shun Lei",
+      "Jiatao Chen",
+      "Mingyu Zhao",
+      "Dapeng Wu",
+      "Zijian Lin",
+      "Jinchao Zhang",
+      "Zhiyong Wu"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "category": "music",
+    "alias": null,
+    "blurb": "Recent advances in large language models have substantially improved long-form song generation.",
+    "tags": [
+      "autoregressive",
+      "long-form",
+      "controllable",
+      "open-source"
+    ],
+    "code": null,
+    "abstract": "Recent advances in large language models have substantially improved long-form song generation. However, existing systems predominantly adopt a \\emph{prompt-conditioned} paradigm, where heterogeneous musical control signals across different temporal granularities remain entangled within free-form prompts. Although recent methods improve controllability through temporal or section-level prompting, user intentions are still represented as unstructured textual descriptions, making fine-grained musical decisions difficult to explicitly organize, inspect, and revise before generation. To address this limitation, we propose SongSculpt, a plan-conditioned framework for controllable long-form song generation. Instead of directly conditioning autoregressive generation on free-form prompts, SongSculpt first transforms user instructions into a Structured Temporal Plan, which explicitly disentangles heterogeneous control signals into structured global attributes and temporally evolving segment-level plans before generation. The resulting plan is jointly grounded into autoregressive generation through segment-wise plan grounding, track-factorized realization, and boundary-aware transition modeling, while SAMP-DPO performs segment-aware multi-granularity preference optimization aligned with the hierarchical planning structure. Experiments demonstrate that SongSculpt consistently outperforms state-of-the-art open-source song generation models in both objective evaluations and human preference studies. More importantly, our results suggest that explicitly separating musical planning from musical realization establishes plan-conditioned generation as a more effective conditioning paradigm for fine-grained controllable generation.",
+    "score": 18,
+    "matched": [
+      "song generation",
+      "music",
+      "-limitations"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": 0,
+    "arxiv_categories": [
+      "cs.SD"
+    ],
+    "status": "pending",
+    "published_date": "2026-11-27",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.37197",
+    "title": "Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
+    "authors": [
+      "Hikaru Asano",
+      "Yotaro Kubo",
+      "So Kuroki"
+    ],
+    "year": 2026,
+    "date": "2026-11-27",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Text-to-speech (TTS) models learn pronunciation from transcribed speech but must read written text, whose vocabulary is often rare in speech.",
+    "tags": [
+      "benchmark",
+      "dataset",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Text-to-speech (TTS) models learn pronunciation from transcribed speech but must read written text, whose vocabulary is often rare in speech. This gap is especially severe in Japanese, where many written kanji words are rarely spoken and hard to read from their characters. We quantify this gap and bridge it with large-scale synthetic speech. Comparing 247k hours of podcast transcripts with written text, we find nearly twice as many distinct kanji words in writing at equal size, and 9.4% of written sentences with kanji contain a word seen fewer than ten times in podcasts. Our pilot experiment shows that difficult readings require hundreds of exposures per word. We therefore build the HardToRead (HTR) Dataset: 139k hours (59M verified utterances) covering 126k speech-rare, writing-frequent word-reading pairs misread by the base model, synthesized by a ruby-guided teacher given each reading. On SpeechFreq-Yomi, our 15,150-sentence pronunciation benchmark stratified by transcript frequency, adding the HTR Dataset to podcast fine-tuning raises plain-text TTS accuracy on targeted sentences from 52.9% to 92.3% and matches the ruby-guided teacher on words absent from the transcripts.",
+    "score": 16,
+    "matched": [
+      "text-to-speech",
+      "speech synthesis",
+      "TTS",
+      "speech",
+      "-benchmark",
+      "-pronunciation scoring"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": 0,
+    "arxiv_categories": [
+      "cs.CL",
+      "cs.SD"
+    ],
+    "status": "pending",
+    "published_date": "2026-11-27",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.36104",
+    "title": "Prominence and Boundary Strength Modulation in Speech Synthesis",
+    "authors": [
+      "Pauline Mas",
+      "Kévin Vythelingum",
+      "Jonathan Chevelu",
+      "Marion Ouédraogo",
+      "Olivier Rosec",
+      "Damien Lolive"
+    ],
+    "year": 2026,
+    "date": "2026-11-26",
+    "category": "speech",
+    "alias": null,
+    "blurb": "In Text-to-Speech synthesis (TTS), the prediction and control of prosody from text is a difficult challenge.",
+    "tags": [
+      "controllable",
+      "prosody",
+      "dataset",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "In Text-to-Speech synthesis (TTS), the prediction and control of prosody from text is a difficult challenge. Previous studies have shown that prosodic annotations from an oracle benefit TTS models, improve their prosodic rendering as well as their controllability, and can be predicted solely from text. In this paper, we investigate different strategies of prosodic modulation and control in a FastSpeech2 architecture, using prominence and boundary strength as representation. We compare the performance of several prosody-informed TTS systems, trained with internal continuous predictors and/or data-driven labels, on a French audiobook dataset. Their controllability is tested by providing them with external prosodic guidance. Labelbased systems exhibit the best controllability in our experiments, while prosody-awareness especially improves boundary strength modulation.",
+    "score": 16,
+    "matched": [
+      "text-to-speech",
+      "speech synthesis",
+      "TTS",
+      "speech",
+      "prosody",
+      "-investigation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": "HAL",
+    "citations": 0,
+    "arxiv_categories": [
+      "cs.CL"
+    ],
+    "status": "pending",
+    "published_date": "2026-11-26",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.36094",
+    "title": "Codec training with implicit bandwidth extension for high fidelity speech synthesis",
+    "authors": [
+      "Thomas Merritt",
+      "Rasmus Dall",
+      "Felipe Espic",
+      "Vivian Hu",
+      "Felix Vaughan",
+      "Ger Carney",
+      "Marco Marchini",
+      "Erik Henriksson",
+      "Moritz Haller"
+    ],
+    "year": 2026,
+    "date": "2026-11-26",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Many modern state-of-the-art speech synthesis systems are based on two independently-trained components: 1) a neural codec, 2) an LLM-like model which predicts codec codes given the text to be generated.",
+    "tags": [
+      "LLM",
+      "neural codec",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Many modern state-of-the-art speech synthesis systems are based on two independently-trained components: 1) a neural codec, 2) an LLM-like model which predicts codec codes given the text to be generated. Whilst effective on lower fidelity speech, to achieve highly natural high fidelity speech we need to scale the approach to output high fidelity waveforms. The standard approach is to provide the target waveform at the input to the codec model during training, relying on the model to learn codes that reconstruct speech well and are predictable by downstream models. Instead, we propose a codec approach which trains on lower fidelity speech at the input and outputs high fidelity speech. This requires the model to implicitly learn the task of bandwidth extension (BWE). The proposed approach is demonstrated to outperform the standard approach for speech synthesis and achieves state-of-the-art BWE performance without requiring additional components.",
+    "score": 16,
+    "matched": [
+      "speech synthesis",
+      "speech"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": 0,
+    "arxiv_categories": [
+      "eess.AS",
+      "cs.CL",
+      "cs.SD"
+    ],
+    "status": "pending",
+    "published_date": "2026-11-26",
+    "sources": [
+      "openalex"
+    ],
+    "enriched": "2026-12-03"
+  },
+  {
+    "id": "2611.36091",
+    "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+    "authors": [
+      "Tianyu Peng",
+      "Yingzhuo Deng",
+      "Jiajun Zhang"
+    ],
+    "year": 2026,
+    "date": "2026-11-26",
+    "category": "speech",
+    "alias": null,
+    "blurb": "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models.",
+    "tags": [
+      "LLM",
+      "controllable",
+      "emotion",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models. However, this kind of TTS-synthetic SFT treats TTS models only as offline teachers and provides no feedback on the student's online generation, leaving the student's on-policy acoustic errors such as flattened emotion, unstable speaking rate, and inappropriate loudness uncorrected. We propose TAPD, a TTS-guided acoustic policy distillation framework that uses a frozen controllable TTS model as a lightweight acoustic teacher for speech LLM (student) post-training. After each student rollout, TAPD evaluates the cumulative speech prefix at each audio-chunk boundary and assigns the tail-region teacher-forcing NLL associated with the newly appended chunk as localized feedback. This feedback is mapped to the student's audio-token policy without requiring shared tokenization, output space, or teacher logits, enabling heterogeneous acoustic distillation. Experiments on multiple paralinguistic dimensions with two TTS teachers show that TAPD consistently achieves the best student-side average instruction-following rate. It outperforms matched TTS-synthetic SFT by 5.53 and 5.06 percentage points under the two teacher settings, respectively. Score validation and ablation studies further confirm the effectiveness of TTS-derived acoustic feedback, chunk-level credit assignment, and selective distillation.",
+    "score": 16,
+    "matched": [
+      "TTS",
+      "speech"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CL",
+      "eess.AS"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.36699",
+    "title": "GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation",
+    "authors": [
+      "Saksham Singh Kushwaha",
+      "Preet Mukeshkumar Sojitra",
+      "Ahnaf Adib",
+      "Weiguo Pian",
+      "Harsh Singh",
+      "Zijun Cui",
+      "Jia Li",
+      "Sarthak Kumar Maharana",
+      "Lujing Xie",
+      "Shijian Deng",
+      "Kai Wang",
+      "Latifur Khan",
+      "Wei Xiong",
+      "Yapeng Tian"
+    ],
+    "year": 2026,
+    "date": "2026-11-26",
+    "category": "vta",
+    "alias": null,
+    "blurb": "Recent advances in audio-visual generation have demonstrated impressive capabilities, yet large-scale, high-quality training data with reliable audio-visual correspondence remains scarce and largely inaccessible.",
+    "tags": [
+      "zero-shot",
+      "audio-visual",
+      "open-source",
+      "dataset"
+    ],
+    "code": null,
+    "abstract": "Recent advances in audio-visual generation have demonstrated impressive capabilities, yet large-scale, high-quality training data with reliable audio-visual correspondence remains scarce and largely inaccessible. We introduce GenAV-1.5M, an in-the-wild dataset of 1.54 million audio-visual clips spanning 182 sound-source categories, with rich joint captions. Curating such data at scale is challenging, as audible events may lack visible sources, while speech and music can obscure meaningful audio-visual correspondence. To address these challenges, we develop a scalable, cost-effective pipeline combining zero-shot unimodal filtering, selective audio suppression, and joint audio-visual correspondence verification using open-source models. We evaluate GenAV-1.5M across video-to-audio, audio-to-video, and joint audio-visual generation. Models trained on our dataset achieve substantial improvements in generation quality, reducing Fr'echet Audio Distance from 13.85 to 7.88 for video-to-audio generation and Fr'echet Video Distance from 251.08 to 50.11 and 114.10 to 70.52 for audio-to-video and joint generation, respectively, relative to established baselines on GenAV-Test. Additional evaluations demonstrate strong performance on external benchmarks, while scaling studies and human assessments further validate the dataset's usefulness. We will release GenAV-1.5M and our curation pipeline to advance research in audio-visual generation.",
+    "score": 14,
+    "matched": [
+      "video-to-audio",
+      "audio-visual generation",
+      "-evaluation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CV",
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.34241",
+    "title": "TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech",
+    "authors": [
+      "Dewei Kong"
+    ],
+    "year": 2026,
+    "date": "2026-11-25",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Autoregressive speech-token language models enable high-quality TTS but suffer from latency growth with sequence length, word omission or repetition without explicit alignment, and fidelity limits from discrete codebooks.",
+    "tags": [
+      "autoregressive",
+      "LLM",
+      "streaming",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Autoregressive speech-token language models enable high-quality TTS but suffer from latency growth with sequence length, word omission or repetition without explicit alignment, and fidelity limits from discrete codebooks. We present TigerTTS, a production-grade LLM TTS system built around a lightweight non-autoregressive NAR model. With explicit alignment, the NAR model drafts tokens for the entire utterance, which are refined frame-by-frame by a compact autoregressive LLM. The draft is aligned frame-for-frame with LLM targets and injected at the input, ensuring training-inference consistency. Leveraging its accuracy, the LLM predicts 12 tokens per step across 3 frames and 4 groups, while a conditional-total-correlation bound keeps parallel prediction nearly lossless. We use a codebook-free FSQ tokenizer with four parallel groups and about 1800 bps to avoid codebook collapse. The backbone keeps positional information only in input embeddings, enabling exact MLA weight absorption and a four-fold KV-cache reduction. Decoding uses CUDA Graphs with a graph-safe multinomial sampler. A Fast mode further reduces first-packet latency: the NAR generator acts as a prefix synthesizer with RTF 0.03, producing the first 500 ms before LLM decoding. With CUDA-Graph decoding, TigerTTS reaches RTF 0.05, about 20x real-time, on one GPU. Despite using a 0.15B backbone, it outperforms standard PyTorch inference of VoxCPM2 2B by 5x and CosyVoice 2 by 16x. TigerTTS achieves the lowest CER and WER on SEED, 1.09 and 1.67, and strong WER, NMOS, and speaker similarity on LibriSpeech test-clean, 2.22, 4.36, and 0.820. Fast-mode guided semantic tokens provide a well-aligned content prior, reducing dropped words, loops, and runaway generation without sacrificing speed.",
+    "score": 20,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.33937",
+    "title": "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS",
+    "authors": [
+      "Haitao Li",
+      "Tian Tan",
+      "Yuguang Yang",
+      "Guanrou Yang",
+      "Wenhao Guan",
+      "Chenglin Li",
+      "Shan Yang",
+      "Xie Chen"
+    ],
+    "year": 2026,
+    "date": "2026-11-25",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Instruction-following text-to-speech (Instruct-TTS) renders a target transcript in the manner described by a free-form natural-language instruction, and a good rendition must succeed on three fronts at once: following the instruction…",
+    "tags": [
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Instruction-following text-to-speech (Instruct-TTS) renders a target transcript in the manner described by a free-form natural-language instruction, and a good rendition must succeed on three fronts at once: following the instruction, pronouncing the transcript correctly, and sounding natural. Reinforcement learning has become the standard way to post-train such generative models toward human preferences, and TTS systems increasingly adopt it. When the three objectives are optimized together under a single scalar reward, typically with group relative policy optimization (GRPO), training tends to be unstable: the objectives compete, and the shared update drifts toward whichever one is easiest to improve, producing a seesaw among them. We instead adapt on-policy distillation (OPD), which fuses several single-objective teachers by matching their velocity fields on the student's own rollouts. Realizing this for Instruct-TTS first calls for a sound reward on each axis, which we analyze carefully: a distilled Qwen-Omni proxy for the costly Gemini judge, dialect-free data for the WER reward, and DNSMOS in place of the language-biased UTMOS. We then train three single-objective teachers with GRPO and fuse them with OPD, routing each rollout to the instruction-following or WER teacher by its data domain and letting every rollout additionally follow the MOS teacher for quality. This lets instruction following and intelligibility improve together without a trade-off, but the quality target conflicts with instruction following, so following it additively reintroduces the seesaw. We therefore propose conflict-aware velocity fusion, which projects the quality target off the direction that opposes the primary objective before fusing, and show that it markedly reduces the instruction-following/quality trade-off. The fused model improves over scalar-reward GRPO on all three objectives at once.",
+    "score": 16,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech",
+      "-analysis",
+      "-judge"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.LG",
+      "cs.AI",
+      "eess.AS"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.32795",
+    "title": "Is Prosody Encoded in the Neural Audio Codec Mimi?",
+    "authors": [
+      "Nicolas Ballier",
+      "Artem Saloev",
+      "Erin Pacquetet",
+      "Taylor Arnold"
+    ],
+    "year": 2026,
+    "date": "2026-11-24",
+    "category": "codec",
+    "alias": null,
+    "blurb": "Neural audio codecs (NACs) have become a fundamental infrastructure for modern speech-language models, discretizing continuous speech signals into token sequences that enable large language models to process and generate audio.",
+    "tags": [
+      "neural codec",
+      "prosody",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Neural audio codecs (NACs) have become a fundamental infrastructure for modern speech-language models, discretizing continuous speech signals into token sequences that enable large language models to process and generate audio. Most research evaluates codec quality at the decoding phase, assessing the naturalness of reconstructed speech. However, little research investigates what phonetic information is captured during encoding. In this paper, we investigated the potential correlates of prosody in the NAC Mimi, a codec used by conversational speech agents such as Moshi and Sesame and used in downstream tasks such as speech-to-speech translation (Hibiki).",
+    "score": 18,
+    "matched": [
+      "neural audio codec",
+      "audio codec",
+      "-assessment",
+      "-investigation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": "10.21437/SpeechProsody.2026-115",
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CL"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.30723",
+    "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+    "authors": [
+      "Y. Lu",
+      "L. Wang",
+      "S. Okada"
+    ],
+    "year": 2026,
+    "date": "2026-11-23",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Speech language models (LMs) generate speech as sequences of discrete tokens, requiring tokenizers that preserve both acoustic detail and linguistic content at a low bitrate.",
+    "tags": [
+      "autoregressive",
+      "zero-shot",
+      "discrete tokens",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Speech language models (LMs) generate speech as sequences of discrete tokens, requiring tokenizers that preserve both acoustic detail and linguistic content at a low bitrate. Semanticenhanced tokenizers may discard acoustic detail, whereas acousticoriented tokenizers retain acoustic variation that hinders language modeling. Unified tokenizers combine both, but encoding them within a single feature space can cause interference, and existing methods typically align acoustic features to fixed targets from a frozen semantic teacher. We propose Bidirectionally Aligned Semantic-Acoustic Tokenization (BiSAT), a unified framework with separate acoustic and semantic branches coupled by a shared-index mechanism. During training, each branch has its own encoder, codebook, and decoder, and at every frame a shared index minimizes the combined quantization error across both branches. BiSAT thus learns acoustic and semantic representations in separate continuous spaces while producing a single discrete code stream, jointly optimizing both encoders without fixed semantic teachers. Built on BiSAT, BiSAT-TTS pairs an autoregressive text-speech LM with a conditional flow-matching acoustic decoder for zero-shot text-to-speech. Reconstruction, frozen-code understanding, and diagnostic analyses show that BiSAT preserves accessible linguistic and acoustic structure in a low-bitrate single stream, generalizes strongly to in-thewild and out-of-domain speech, and learns complementary paired codebooks. BiSAT-TTS matches or surpasses state-of-the-art speech LM-based TTS baselines with less training data, demonstrating that accessible code structure, not reconstruction quality alone, benefits autoregressive speech modeling. The audio demos are available at https://seekmind-lab.github.io/bisat-demo.",
+    "score": 13,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech",
+      "-analysis"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "eess.AS"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.29226",
+    "title": "Tenlai-TTS 2.0: Continuous-Representation LLM-Based TTS System with End-to-End Training",
+    "authors": [
+      "Changfeng Gao",
+      "Yong Ren",
+      "Jun Yuan",
+      "Zhengkun Tian",
+      "Ye Bai",
+      "Zhao You",
+      "Shidong Shang"
+    ],
+    "year": 2026,
+    "date": "2026-11-22",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Autoregressive text-to-speech (TTS) with continuous speech latents avoids quantization-induced information loss, but typically relies on a latent space that is learned separately and then frozen before language-model training.",
+    "tags": [
+      "diffusion",
+      "autoregressive",
+      "transformer",
+      "LLM"
+    ],
+    "code": null,
+    "abstract": "Autoregressive text-to-speech (TTS) with continuous speech latents avoids quantization-induced information loss, but typically relies on a latent space that is learned separately and then frozen before language-model training. Such a space must satisfy two competing requirements: it must retain enough acoustic detail for high-fidelity reconstruction, yet be sufficiently structured and regularized to support autoregressive prediction by a language model. We present Tenlai-TTS 2.0, which learns continuous speech representations through end-to-end training to balance acoustic detail with autoregressive predictability. The model comprises a speech encoder with a capacity-controlled Gaussian bottleneck, a large language model (LLM) with an autoregressive diffusion transformer (AR-DiT) head, a flow-matching (FM) mel-spectrogram decoder, and a multi-task recognition model (RM). With energy normalization and fixed-variance Gaussian noise, the bottleneck has a closed-form upper bound on its information rate. Through joint optimization with reconstruction, recognition, and next-patch prediction objectives, we learn continuous speech representations that suit all three tasks and train the LLM and AR-DiT for autoregressive generation. The LLM and AR-DiT are further optimized using differentiable reconstruction and recognition feedback on their predicted latents through the FM decoder and RM. On Seed-TTS-eval, this feedback-based optimization reduces character error rate (CER) from 0.82% to 0.74% on test-zh and from 8.32% to 7.08% on test-hard-zh, and word error rate (WER) from 1.32% to 1.27% on test-en, compared with joint training alone. Subsequent reinforcement learning further reduces CER to 6.29% on test-hard-zh and WER to 1.08% on test-en, with speaker similarity scores of 0.811, 0.766, and 0.784 on test-zh, test-en, and test-hard-zh, respectively.",
+    "score": 17,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.AI"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.29475",
+    "title": "Music Circuit: Trace and Control Style Dynamics in Large Music Generation Model",
+    "authors": [
+      "Ruiji Yu",
+      "Wenye Ma",
+      "Gus Xia"
+    ],
+    "year": 2026,
+    "date": "2026-11-22",
+    "category": "music",
+    "alias": null,
+    "blurb": "Musical style, a global attribute that functions throughout a whole piece, is a lever widely used by users in modern large music generation models.",
+    "tags": [
+      "emotion",
+      "dataset",
+      "music"
+    ],
+    "code": null,
+    "abstract": "Musical style, a global attribute that functions throughout a whole piece, is a lever widely used by users in modern large music generation models. Yet how style is represented inside these models, and which components drive it, remains largely unexplored. In language models, circuit analysis traces a representation to a sparse sub-network of a few key components, namely attention heads and MLP neurons, and has been used successfully to explain and control global attributes such as emotion. In this work, we use circuit analysis to study the mechanisms behind musical style. Based on YuE2, we build a dataset that pairs the same lyrics with five styles and design a three-step framework. First, stage localization shows that the style forms mainly in the score-planning stage. Second, static observation across the positions of this stage further reveals that style is not a fixed vector but a dynamic representation across tokens. Third, we therefore merge the activation differences across positions into one direction per style, and trace the neurons and attention heads that drive this direction into a sparse circuit. Without any style text, steering this circuit successfully transfers one piece into the target style, matching and even exceeding the style prompt. To our knowledge, this is the first work to analyze and control musical style at the circuit level in a large music generation model. Audio and score examples are available at https://aristo233.github.io/Music_Circuit/.",
+    "score": 16,
+    "matched": [
+      "music generation",
+      "lyrics",
+      "music",
+      "-analysis"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.29455",
+    "title": "PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis",
+    "authors": [
+      "Firoj Paudel"
+    ],
+    "year": 2026,
+    "date": "2026-11-22",
+    "category": "speech",
+    "alias": null,
+    "blurb": "This paper presents PAWP-TTS, a compact non-autoregressive text-to-speech system for English, Nepali, and English-Nepali code-mixed speech at 24 kHz, with no language model at inference.",
+    "tags": [
+      "autoregressive",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "This paper presents PAWP-TTS, a compact non-autoregressive text-to-speech system for English, Nepali, and English-Nepali code-mixed speech at 24 kHz, with no language model at inference. Deterministic pronunciation knowledge lives in a rule- and lexicon-based bilingual frontend that preserves native Nepali contrasts and avoids Hindi phonology, so the network only models acoustics. Counting every learned inference tensor, including the waveform decoder, PAWP-1.5M (1,490,390 parameters, 5.98 MB) reaches 1.50% English and 1.75% Nepali character error rate under a single ASR recognizer, and 5.04% / 4.02% Nepali / English phoneme error rate (PER) on 600 untouched test utterances. Decoder-centric 281K-parameter models (1.1 MB) stay intelligible across three independent seeds, with equal-budget dense models (5.53 +/- 0.08% NE, 5.34 +/- 0.28% EN PER) outperforming K=2 cross-layer shared-basis models (6.35 +/- 0.11% NE, 6.57 +/- 0.47% EN PER). Fixing a frontend/label version mismatch nearly halved Nepali PER, more than any architectural or weight-level change. The paper then studies weight-space programming: inspection-guided, zero-training weight edits. Under strict controls (validation-only selection, one-shot test, paired bootstrap, matched random and same-parameter gradient baselines), edits show real selectivity (27:1 on word-boundary pauses with 96 weights; zero cross-lingual collateral inside language-gated residuals) but no accuracy gain beyond controls. Two apparent targets proved to be label or phonology artifacts. Code, ONNX graphs, and CC BY 4.0 weights are released.",
+    "score": 16,
+    "matched": [
+      "text-to-speech",
+      "speech synthesis",
+      "TTS",
+      "speech",
+      "-pronunciation scoring",
+      "-recognition"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": "https://github.com/Firojpaudel/PAWP_TTS",
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CL",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.38003",
+    "title": "Taomate-F1: Trajectory-Aware Streaming Audio-Visual Generation from First and Last Frames",
+    "authors": [
+      "Chenwei Zhang",
+      "Qijun Gan",
+      "Xinyang Li",
+      "Zichao Yu",
+      "Meiguang Jin",
+      "Junfeng Ma"
+    ],
+    "year": 2026,
+    "date": "2026-11-22",
+    "category": "vta",
+    "alias": null,
+    "blurb": "Interactive digital humans and live storytelling require real-time audiovisual streams whose visual evolution remains controllable over long durations.",
+    "tags": [
+      "streaming",
+      "audio-visual",
+      "controllable"
+    ],
+    "code": null,
+    "abstract": "Interactive digital humans and live storytelling require real-time audiovisual streams whose visual evolution remains controllable over long durations. First and last frames guide each segment toward a specified visual state, while linking successive transitions through shared boundary states supports smooth long-video continuation. The challenge is to reach these targets while preserving temporal continuity, since emitted content becomes irreversible history that constrains subsequent generation. We introduce \\emph{Taomate-F1}, which, to the best of our knowledge, is the first method for streaming first-and-last-frame-to-video-and-audio (FL2VA) generation. Given two boundary images, text, and a duration, our model causally emits synchronized audiovisual blocks. During distillation, we encode the target image at its global terminal time using rotary position embeddings and combine endpoint reconstruction with supervision of intermediate spatial structure and temporal change from paired teacher trajectories. Full-chain gradients propagate this supervision through every retained denoising step within each block. We then refine the distilled generator through reinforcement learning with Cross-Block Group Relative Policy Optimization (CB-GRPO). Building on consistency-model policy optimization, CB-GRPO propagates reward-weighted losses from later blocks through selected history dependencies into earlier content generation. Quality and terminal-image rewards define preferences over complete rollouts. On 168 one-minute transitions, Taomate-F1 leads on eight of nine quality metrics, including temporal stability and color consistency. At ten seconds, its quality is comparable to the bidirectional base model.",
+    "score": 14,
+    "matched": [
+      "audio-visual generation",
+      "-metrics",
+      "-speech enhancement"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.27214",
+    "title": "EAF-TTS: Rethinking Codec-Latent Coordinates for Flow TTS",
+    "authors": [
+      "Yumiao Li",
+      "Haoxiang Jie",
+      "Xinbei Li",
+      "Yaoyuan Yan",
+      "Yue Qu"
+    ],
+    "year": 2026,
+    "date": "2026-11-20",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Latent text-to-speech (TTS) systems generate codec latents decoded by a frozen decoder, but good reconstruction does not ensure geometry suitable for Flow generation from isotropic Gaussian noise.",
+    "tags": [
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Latent text-to-speech (TTS) systems generate codec latents decoded by a frozen decoder, but good reconstruction does not ensure geometry suitable for Flow generation from isotropic Gaussian noise. We present Embedded Acoustic Flow TTS (EAF-TTS), an acoustic-latent adaptation of ELF with phone- and duration-conditioned generation, shared-network terminal correction, and frozen WaveVAE decoding. EAF-TTS supports a fixed ZCA interface estimated from training data and adding no learned parameters. The codec, conditioning modules, Flow backbone, and 20-call inference are shared. The intervention is the full ZCA coordinate protocol---training and sampling coordinates, induced loss metric, and terminal perturbation---not an inference-only transform. In single-speaker LJSpeech, the 64-D training-latent covariance has condition number 1355.44. On text-disjoint Val399 strict-GT with fixed E100 raw checkpoints across three matched seeds, ZCA improves UTMOS22 Strong---an automatic naturalness proxy, not human MOS---by $+0.405\\pm0.027$ over Scalar normalization (mean $\\pm$ seed SD of per-seed paired differences). Absolute scores remain below codec-reference levels. Without retraining, ZCA-5 retains $+0.375\\pm0.027$ UTMOS over Scalar-20 while reducing generation-path RTF by $3.34\\times$. This three-seed analysis shows no statistically detectable WER or exact-match degradation, but does not establish equivalence. ZCA-3 gives $5.03\\times$ with a $+0.165$ UTMOS advantage. At matched reduced call counts, ZCA's advantage shrinks, indicating full-step headroom rather than better low-step integration. A secondary text-only selected-checkpoint result is directionally consistent but confounded by checkpoint type. We claim only proxy-naturalness and measured quality--latency effects within this protocol; human listening, blind text, and broader validation remain necessary.",
+    "score": 16,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech",
+      "-analysis",
+      "-metrics"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.AI"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.27601",
+    "title": "PromptTTSD: Controllable Text to Spoken Dialogue Synthesis with Open-Ended Text Descriptions",
+    "authors": [
+      "Sulong Yang",
+      "Zhi Zeng",
+      "Xiupeng Wu",
+      "Juewen Hu",
+      "Pring Wong",
+      "Shuwu Zhang",
+      "Shuo Chen"
+    ],
+    "year": 2026,
+    "date": "2026-11-20",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Spoken dialogue synthesis aims to generate multi-turn conversational speech from dialogue scripts while maintaining speaker consistency and contextual appropriateness.",
+    "tags": [
+      "LLM",
+      "zero-shot",
+      "voice cloning",
+      "controllable"
+    ],
+    "code": null,
+    "abstract": "Spoken dialogue synthesis aims to generate multi-turn conversational speech from dialogue scripts while maintaining speaker consistency and contextual appropriateness. However, existing models largely lack fine-grained controllability, which is critical for capturing the dynamic, context-dependent style shifts in natural conversations. While prompt-based TTS has enabled such control for single-speaker speech, existing datasets heavily rely on predefined tags, which fundamentally limits their capacity to capture open-ended styles. To address this gap, we propose a scalable pipeline for extracting conversational speech from multi-narrator audiobooks, featuring an improved two-stage alignment algorithm to preserve dialogue continuity, paired with LLM-based extraction of style descriptions directly from narrative text. We release PromptDialog, a large-scale multi-speaker conversational speech dataset comprising 8,383 hours of Chinese speech and 120 hours of English speech, with open-ended style descriptions for 79% of utterances. We further introduce PromptTTSD, a spoken dialogue synthesis model built via a prompt-aware fine-tuning strategy that integrates style prompts into text-speech interleaved sequences. PromptTTSD is an open-source spoken dialogue synthesis model that supports both zero-shot voice cloning and natural language style control. Experiments demonstrate that PromptTTSD not only maintains strong fundamental synthesis capabilities but also achieves competitive open-ended style control compared with proprietary models, and substantially improves contextual appropriateness in multi-turn dialogues.",
+    "score": 14,
+    "matched": [
+      "zero-shot speech",
+      "voice cloning",
+      "TTS",
+      "spoken dialogue",
+      "speech"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.AI"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.25569",
+    "title": "UMelCodec: An Ultra-Low-Bitrate and Lightweight Mel-Domain Neural Speech Codec",
+    "authors": [
+      "Hui-Peng Du",
+      "Yang Ai",
+      "Zhen-Hua Ling"
+    ],
+    "year": 2026,
+    "date": "2026-11-19",
+    "category": "codec",
+    "alias": null,
+    "blurb": "Ultra-low-bitrate speech coding is crucial for bandwidth-constrained communication and compact storage, but preserving intelligibility, naturalness, and fine-grained acoustic details at bitrates of only a few hundred bps remains…",
+    "tags": [
+      "streaming",
+      "dataset",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Ultra-low-bitrate speech coding is crucial for bandwidth-constrained communication and compact storage, but preserving intelligibility, naturalness, and fine-grained acoustic details at bitrates of only a few hundred bps remains challenging. Existing purely acoustic codecs generally operate at relatively high bitrates, whereas incorporating semantic representations can reduce the bitrate, but at the cost of increased complexity. Therefore, we propose UMelCodec, a purely acoustic neural speech codec operating in the mel domain at an ultra-low bitrate of 325 bps with a lightweight architecture. UMelCodec consists of two stages. In the first mel-domain coding stage, alias-free Snake-ConvNeXt (AF-SC) encoder-decoder backbones model temporal and harmonic structures, a factorized single-codebook vector quantizer (VQ) enables ultra-low-bitrate quantization, and a multi-scale mel-spectrogram discriminator (MSMD) improves mel-spectrogram reconstruction. In the second waveform synthesis stage, a lightweight modified discrete cosine transform (MDCT)-based neural vocoder predicts the MDCT spectrum from the reconstructed mel spectrogram and recovers the waveform through inverse MDCT. Experiments on LibriTTS dataset demonstrate that UMelCodec outperforms strong baselines across most objective reconstruction metrics while maintaining competitive subjective naturalness. In terms of model complexity and inference efficiency, UMelCodec has only 19.67 M parameters, requires 1.93 G MACs, and supports real-time inference on both GPU and CPU platforms.",
+    "score": 16,
+    "matched": [
+      "vocoder",
+      "speech codec",
+      "quantization",
+      "-metrics"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "eess.AS"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.24125",
+    "title": "Location Matters: Layer-wise Prompt Conditioning for Voice--Style Disentanglement in Text-to-Speech",
+    "authors": [
+      "David Lindevelt",
+      "Suzan Verberne",
+      "Joost Broekens"
+    ],
+    "year": 2026,
+    "date": "2026-11-18",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Independent control of voice and emotional style characteristics of speech is a long-standing problem in text-to-speech (TTS) systems.",
+    "tags": [
+      "emotion",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Independent control of voice and emotional style characteristics of speech is a long-standing problem in text-to-speech (TTS) systems. We investigate how the conditioning location of voice and style prompts across TTS decoder layers affects the trade-off between preservation and expressiveness for voice identity and emotional style. We introduce a layer-dependent gated fusion mechanism and systematically study which layers should be influenced by which prompt type. Our findings show an asymmetric relationship. Voice benefits from early conditioning for identity preservation, while style benefits from early conditioning for expressiveness. Our findings provide practical guidance that helps neural network architects make an appropriate trade-off for the architecture of TTS systems according to their use cases.",
+    "score": 19,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech",
+      "-investigation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "eess.AS",
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.24453",
+    "title": "Harmonic Circuit: Chord Progression Lies in a Sparse Principal Information Flow in Symbolic Music Models",
+    "authors": [
+      "Ruiji Yu",
+      "Gus Xia"
+    ],
+    "year": 2026,
+    "date": "2026-11-18",
+    "category": "music",
+    "alias": null,
+    "blurb": "Mechanistic Interpretability (MI) seeks to decode neural network computations into human-understandable logic.",
+    "tags": [
+      "music"
+    ],
+    "code": null,
+    "abstract": "Mechanistic Interpretability (MI) seeks to decode neural network computations into human-understandable logic. A core methodology in MI is circuit discovery: identifying the information flow in sub-networks that drive specific model behaviors. While circuit discovery has matured within Natural Language Processing (NLP), the interpretable circuits in music models remain largely unexplored. In this work, we identify a music-functional circuit within two symbolic music generative models: ChatMusician and MuPT. The music function we consider is the prediction of the terminal tonic root in a classical harmonic progression pattern $I \\ldots V \\rightarrow I$. We use the Auto-Emergence algorithm to extract a principal sparse sub-network as the identified circuit. Validation via causal intervention confirms that this identified circuit is a primary driver of harmonic progression behaviors in the symbolic music models. To our knowledge, this represents the first systematic circuit-discovery study conducted within the music domain. Our demo page is available at: https://ukiyo23rui.github.io/auto-emergence-demo/.",
+    "score": 13,
+    "matched": [
+      "symbolic music",
+      "music"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.22593",
+    "title": "High-Fidelity Binarized Neural Vocoder",
+    "authors": [
+      "Andong Li",
+      "Tong Lei",
+      "Xiaodong Li",
+      "Chengshi Zheng"
+    ],
+    "year": 2026,
+    "date": "2026-11-17",
+    "category": "codec",
+    "alias": null,
+    "blurb": "Neural vocoders have achieved remarkable progress in high-fidelity waveform generation in recent years, but most existing methods still rely on full-precision operators, leading to non-negligible storage and computational costs during…",
+    "tags": [
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Neural vocoders have achieved remarkable progress in high-fidelity waveform generation in recent years, but most existing methods still rely on full-precision operators, leading to non-negligible storage and computational costs during inference. Binary neural networks (BNNs) provide an alternative direction by quantizing weights and activations to 1 bit. However, directly applying binarization to neural vocoders is rather challenging as it inherently incurs severe information loss. To this end, we propose BiVoC, a BNN-oriented time-frequency neural vocoder for high-fidelity waveform generation. Building on our previous full-precision RNDVoC framework, BiVoC adapts the inverse-problem formulation, range-null decomposition, and fineto-coarse non-uniform subband modeling to the 1-bit setting. Specifically, we develop a simple binarized convolutional unit to provide stable time-frequency feature modeling under binary representations. Furthermore, we analyze the quality-complexity sensitivity of different modules and propose a mixed-precision design to retain quality-sensitive components in full precision while binarizing computation-dominant parts. Extensive experiments are conducted on LibriTTS and multiple out-of-distribution benchmarks. Both objective and subjective results demonstrate that BiVoC substantially outperforms BNN variants obtained by directly binarizing existing vocoders, while achieving competitive performance against several mainstream full-precision vocoder baselines under much lower theoretical computational cost. These results demonstrate the promising potential of BNNs in the audio generation field. Codes and pre-trained weights are available at https://github.com/Andong-Li-speech/BiVoC.",
+    "score": 15,
+    "matched": [
+      "vocoder",
+      "waveform generation",
+      "-analysis"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": "https://github.com/Andong-Li-speech/BiVoC",
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.20822",
+    "title": "No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices",
+    "authors": [
+      "Juliana Francis",
+      "Robin Netzorg",
+      "Joakim Gustafson",
+      "Éva Székely"
+    ],
+    "year": 2026,
+    "date": "2026-11-16",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Gender expansive voices remain underrepresented in speech datasets, which could cause challenges with generalizability in zero-shot Text-To-Speech (TTS) systems.",
+    "tags": [
+      "zero-shot",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Gender expansive voices remain underrepresented in speech datasets, which could cause challenges with generalizability in zero-shot Text-To-Speech (TTS) systems. We evaluate six zero-shot TTS models on two datasets: one containing non gender expansive voices (N-GE) and one with gender expansive (GE) voices from self-identified speakers. Human ratings found that 2 of the 6 models synthesize less similar GE voices compared to N-GE voices, and 3 have improved performance for GE voices. Automated evaluations yield conflicting results, with speaker similarity and automated mean opinion score predictors rating performance of GE voices inconsistently between models and human ratings. This highlights a potential blind spot in evaluation pipelines, emphasizing a need for more representative data and metrics that better capture human perceptual judgments. Our findings stress the need to include transgender, queer, and minority communities in creation of better datasets and model training.",
+    "score": 13,
+    "matched": [
+      "text-to-speech",
+      "zero-shot speech",
+      "TTS",
+      "speech",
+      "-evaluation",
+      "-limitations",
+      "-metrics"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": "10.21437/Interspeech.2026-709",
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.19787",
+    "title": "Rethinking Post-Training for Expressive Zero-Shot Text-to-Speech",
+    "authors": [
+      "Jingbin Hu",
+      "Xinfa Zhu",
+      "Hao Wang",
+      "Wenjie Tian",
+      "Kangxiang Xia",
+      "Hangrui Hu",
+      "Kexin Huang",
+      "Jin Xu",
+      "Liumeng Xue",
+      "Lei Xie"
+    ],
+    "year": 2026,
+    "date": "2026-11-15",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Zero-shot voice cloning typically emphasizes preserving the timbre and prosodic characteristics of a reference speaker.",
+    "tags": [
+      "zero-shot",
+      "voice cloning",
+      "emotion",
+      "prosody"
+    ],
+    "code": null,
+    "abstract": "Zero-shot voice cloning typically emphasizes preserving the timbre and prosodic characteristics of a reference speaker. However, in real-world use, speech should adapt its delivery to the target text rather than remain tied to a fixed speaking style. In this work, we formulate this problem as text-adaptive prosody synthesis for zero-shot voice cloning and study how post-training can endow a cloning model with this capability. We develop a three-stage framework. First, Direct Preference Optimization (DPO) provides a cold start by aligning the model with text-appropriate expressive speech. Second, Group Sequence Policy Optimization (GSPO) jointly optimizes prosodic expressiveness, acoustic quality, intelligibility, and speaker similarity. Finally, context-conditioned On-Policy Self-Distillation (OPSD) enables self-improvement by transferring expressive behavior from strong-reference to weak-reference conditions. On Qwen3-TTS, our framework improves Emotion from 18.5 to 81.2 and Paralinguistics from 38.4 to 73.9. Extensive ablations validate the role of each stage.",
+    "score": 20,
+    "matched": [
+      "text-to-speech",
+      "zero-shot speech",
+      "voice cloning",
+      "TTS",
+      "expressive speech",
+      "speech",
+      "prosody"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "eess.AS"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.19832",
+    "title": "ProTTS: End-to-End Prominence-aware Natural and Controllable Text-to-Speech via Automatic Word Stress Discovery",
+    "authors": [
+      "Sai Harshitha Aluru",
+      "Chiranjeevi Yarra"
+    ],
+    "year": 2026,
+    "date": "2026-11-15",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Natural speech conveys meaning not only through words, but also through the prominence on a few words.",
+    "tags": [
+      "zero-shot",
+      "controllable",
+      "prosody",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Natural speech conveys meaning not only through words, but also through the prominence on a few words. Yet most text-to-speech (TTS) systems remain prominence-unaware, existing prominence-aware TTS require external stress annotations, while unsupervised stress detectors operate in isolation, disconnected from synthesis. This creates a fundamental gap no existing system can automatically discover where stress should be placed, realize it as natural-sounding prosody, and offer user control over emphasis placement, all within a single model. To circumvent this, we propose ProTTS, a unified framework where stress detection emerges from the TTS model itself and, in turn, guides it to synthesize more natural and controllable speech. We incorporate a clustering head into the variance adaptor of FastSpeech_2 that discovers word stress directly from aggregated prosodic features. The discovered stress then drives emphasis variance predictors that modify pitch, energy, and duration for stressed words. The framework is trained end-to-end: TTS reconstruction and clustering losses jointly shape a stress-discriminative feature space without requiring stress labels at any stage. At inference, the same architecture also supports user-controllable emphasis by accepting a custom stress mask. We evaluate ProTTS on ISLE (non-native), LibriTTS, VCTK (native training), and three evaluation benchmarks (Tatoeba, TinyStress-15k, EmphAssess). Listeners prefer ProTTS over the baseline with a MOS of 3.96 vs. 3.12 and 83.5% preference rate. For stress detection, ProTTS achieves 0.839/0.861 F1 on ISLE (German/Italian L2), outperforming unsupervised (0.70) and supervised (0.82) baselines, and 0.933 F1 in zero-shot transfer to Tatoeba.",
+    "score": 19,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech",
+      "prosody",
+      "-detection",
+      "-evaluation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "eess.AS",
+      "cs.LG"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.19145",
+    "title": "A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech",
+    "authors": [
+      "Jing Pan",
+      "Haibin Wu",
+      "Minxue Niu",
+      "Florian Metze",
+      "Yuzong Liu"
+    ],
+    "year": 2026,
+    "date": "2026-11-14",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Non-verbal vocalizations (NVs), such as laughter and breath, carry affective cues that words alone do not convey. Yet NV data remains scarce because speech annotation pipelines often omit or normalize these events.",
+    "tags": [
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Non-verbal vocalizations (NVs), such as laughter and breath, carry affective cues that words alone do not convey. Yet NV data remains scarce because speech annotation pipelines often omit or normalize these events. Existing work has improved NV text-to-speech through model design and data curation, but whether one NV token can help a model learn another has received little systematic study. We investigate this cross-token transferability in a controlled CosyVoice 2 setup. We first trace a laughter-only scaling curve, then hold laughter at 200 or 1,600 examples while adding breath, sigh, cough, lip-smack, or neutral speech. With only 200 laughter examples, adding 3,200 cough examples raises end-to-end laughter F1 from 0.170 to 0.529, surpassing the 0.495 obtained from 1,600 laughter examples alone. At the 1,600-example anchor, cough reaches 0.695, nearly matching 6,400 laughter examples (0.697). Waveform-level Whisper-D scoring and a semantic-token transcriber show consistent trends. Cross-token transfer therefore offers a complementary route to low-resource NV generation.",
+    "score": 18,
+    "matched": [
+      "text-to-speech",
+      "speech",
+      "-annotation",
+      "-investigation",
+      "-pronunciation scoring"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CL"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.19030",
+    "title": "Beyond Controllability: Speaker Diversity in Instruction-Guided Text-to-Speech",
+    "authors": [
+      "Yi-Cheng Lin",
+      "Jia-Kai Dong",
+      "Kuan-Yu Chen",
+      "Szu-Chi Chen",
+      "Jian-Jiun Ding",
+      "Sung-Feng Huang",
+      "Yusuke Hirota",
+      "Hung-yi Lee"
+    ],
+    "year": 2026,
+    "date": "2026-11-14",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Instruction-guided text-to-speech (ITTS) lets users specify voice properties in natural language.",
+    "tags": [
+      "controllable",
+      "emotion",
+      "open-source",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Instruction-guided text-to-speech (ITTS) lets users specify voice properties in natural language. Applications from conversational AI character voices to synthetic training data for downstream speech models depend on the system producing many distinct voices when the same broad category is requested repeatedly. No prior work audits whether ITTS outputs are in fact diverse, either compared to real speech or across attribute values. We evaluate seven open-source ITTS systems using speaker embeddings whose representational capacity we independently validate. Every system produces speaker distributions markedly narrower than real speech. Furthermore, female prompts produce less diverse voice pools than male prompts across most systems. In contrast, accent and emotion prompts barely alter speaker diversity in most systems, but reveal a strong controllability bias toward North American English and neutral speech. These results show that diversity and controllability capture complementary weaknesses, neither of which alone is sufficient to evaluate ITTS. Our code and data are available at https://github.com/dlion168/ITTS-Speaker-Diversity.",
+    "score": 18,
+    "matched": [
+      "text-to-speech",
+      "speech",
+      "-evaluation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": "https://github.com/dlion168/ITTS-Speaker-Diversity",
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CL",
+      "eess.AS"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.19260",
+    "title": "Auditory-Feedback-Conditioned Flow TTS for Implicit Lombard Adaptation",
+    "authors": [
+      "Yunya Wang",
+      "Satoshi Nakamura"
+    ],
+    "year": 2026,
+    "date": "2026-11-14",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Conventional text-to-speech (TTS) systems can lose intelligibility in noise environments because they cannot adapt to environmental changes.",
+    "tags": [
+      "prosody",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Conventional text-to-speech (TTS) systems can lose intelligibility in noise environments because they cannot adapt to environmental changes. However, humans tend to increase their vocal efforts in noisy environments, a phenomenon known as the Lombard effect. Building on an auditory-feedback Lombard TTS, we investigate whether a pretrained Flow-based TTS can learn acoustic adaptation directly from auditory feedback without explicit prosodic control. Signal-to-noise ratio (SNR) feedback and automatic speech recognition (ASR) feedback are extracted from the noise-corrupted waveforms and injected into the Flow-matching condition for utterance refinement and causal block-level updates. We assess feedback benefits across prompting and noise conditions using plain/Lombard prompting, prompt-switching controls, and paired-finetuning. Experiments show that while finetuning provides strong robustness under in-domain conditions, auditory feedback yields additional cue-dependent benefits that generalize to unseen noise. Moreover, stronger power/F0 tracking alone does not guarantee better speech intelligibility or quality.",
+    "score": 16,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech",
+      "prosody",
+      "-assessment",
+      "-investigation",
+      "-recognition"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.CL"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.18898",
+    "title": "Factorized Self-Supervised Speech Tokenization",
+    "authors": [
+      "Benjamin Van Niekerk",
+      "Jean-Philippe Letendre",
+      "Nicol Visser",
+      "Hugo Seute",
+      "Herman Kamper",
+      "Mirco Ravanelli"
+    ],
+    "year": 2026,
+    "date": "2026-11-13",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Speech tokenizers convert audio into discrete units, enabling language models to process and generate speech.",
+    "tags": [
+      "discrete tokens",
+      "prosody",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Speech tokenizers convert audio into discrete units, enabling language models to process and generate speech. The goal is to learn compact, text-like representations while preserving enough detail to reconstruct a speaker's voice and delivery. We propose Facto: a factorized tokenizer that disentangles time-varying information (content and prosody) from static components (speaker identity and recording conditions). We build on a recent linear factorization method for self-supervised features, extending it to handle unseen speakers. Then, we cluster the factorized space and train a lightweight decoder to reconstruct audio from the resulting tokens. By removing the static components before clustering, our tokens are more robust to small noise perturbations. We validate this by testing token stability under various noise conditions. Next, we theoretically analyze Facto's convergence and scaling properties, quantifying how the factorization improves with the number of training speakers. Finally, we evaluate Facto on a range of downstream tasks. We show that greater token stability translates into improved text-to-speech performance and competitive results in voice conversion and spoken language modeling. Code and checkpoints at https://github.com/ubisoft/ubisoft-laforge-facto/ and demo page at https://ubisoft-laforge.github.io/speech/facto/.",
+    "score": 13,
+    "matched": [
+      "text-to-speech",
+      "voice conversion",
+      "speech",
+      "prosody",
+      "-analysis",
+      "-evaluation"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": "https://github.com/ubisoft/ubisoft-laforge-facto",
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.LG",
+      "eess.AS"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.15464",
+    "title": "RSE-TTS: Compact Text-to-Speech through Shared Text-Aware Reference Encoding and Generation",
+    "authors": [
+      "Ming Ma",
+      "Mingjie Chen",
+      "Yuanzhong Zheng",
+      "Hengyao Bao",
+      "Hailin Yu",
+      "Shijing Yu",
+      "Hao Qiu",
+      "Gongfan Cao",
+      "Xiao Li",
+      "Xuemin Zhao",
+      "Youhai Jiang"
+    ],
+    "year": 2026,
+    "date": "2026-11-11",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Can a speech generator also serve as an effective voice encoder? We show that a pretrained autoregressive text-to-speech (TTS) backbone can be repurposed for reference compression, improving speaker similarity in subsequent synthesis.",
+    "tags": [
+      "autoregressive",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Can a speech generator also serve as an effective voice encoder? We show that a pretrained autoregressive text-to-speech (TTS) backbone can be repurposed for reference compression, improving speaker similarity in subsequent synthesis. Jointly encoding reference speech and its transcript further strengthens this capability. Controlled ablations and activation interventions trace the text benefit through intermediate acoustic representations into the compressed vectors that condition generation. Building on these findings, we introduce RSE-TTS, whose Reconstructive Speaker Encoder (RSE) shares the generation backbone and compresses paired reference text and speech into eight continuous vectors. Sharing reduces encoder-generator parameters by 48% relative to independent pretrained encoding. Large-scale English training yields a 118M-parameter generator that improves both word error rate and speaker similarity over the corresponding official MOSS-TTS-Nano cloning modes on all three English benchmarks. Combined with acoustic continuation, RSE-TTS approaches the speaker similarity of substantially larger systems while achieving lower WER than the evaluated CosyVoice 3 and MOSS-TTS-Local models. Audio samples are available at https://voxnexusai.github.io/RSE-TTS/.",
+    "score": 20,
+    "matched": [
+      "text-to-speech",
+      "TTS",
+      "speech"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD",
+      "eess.AS"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.13845",
+    "title": "Alania-2: Turkish text-to-speech with instant and fine-tuned voice cloning",
+    "authors": [
+      "Sezgin Saygili",
+      "Emre Kaplaner",
+      "Oncel Ozgul",
+      "Fikri San Koktas"
+    ],
+    "year": 2026,
+    "date": "2026-11-10",
+    "category": "speech",
+    "alias": null,
+    "blurb": "We present Alania-2, a Turkish text-to-speech (TTS) system with two built-in voices, voice design from text descriptions, and two kinds of voice cloning.",
+    "tags": [
+      "diffusion",
+      "voice cloning",
+      "benchmark",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "We present Alania-2, a Turkish text-to-speech (TTS) system with two built-in voices, voice design from text descriptions, and two kinds of voice cloning. Alania-2 is a 488M-parameter model with the VoxCPM architecture, which generates continuous audio latents with a diffusion head on top of a language-model backbone. We train it from scratch on 18,195 hours of Turkish speech, 90% of which is synthetic speech produced by a larger teacher model and filtered automatically. A text normalizer rewrites numbers, abbreviations and foreign names into the words a Turkish speaker would say; without it, none of 96 test sentences with digits kept all its critical parts, such as an amount or a date, through synthesis and speech recognition, against 86 with it. On Freya-TR-Eval, a public benchmark of 495 Turkish sentences scored with automatic speech recognition, Alania-2 reaches a word error rate of 1.44%, compared with 5.99% for our previous system. On its built-in voices, it comes within half a point of character error rate of a 2.3B-parameter model at under a quarter of the size, and a 7.6M-parameter single-voice model trained with the same recipe matches the most intelligible systems we measured, which suggests that training data matters more for intelligibility than model size. We also report practical findings on voice cloning: conditioning on the reference audio alone, rather than continuing it, cuts skipped words from 21.9% to 1.7%; 20-30 seconds of reference audio works best; and a low-rank adapter trained in about two minutes raises speaker similarity well above instant cloning. Finally, we describe inference-engine changes that bring first audio down to 32 ms for a single stream. We release our evaluation harness and three Turkish speech and text datasets.",
+    "score": 19,
+    "matched": [
+      "text-to-speech",
+      "voice cloning",
+      "TTS",
+      "speech",
+      "-benchmark",
+      "-evaluation",
+      "-recognition"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CL",
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.13811",
+    "title": "Antalia-2 Mini: A 7.6-million-parameter Turkish text-to-speech model trained entirely on synthetic speech",
+    "authors": [
+      "Sezgin Saygili",
+      "Emre Kaplaner",
+      "Oncel Ozgul",
+      "Fikri San Koktas"
+    ],
+    "year": 2026,
+    "date": "2026-11-10",
+    "category": "speech",
+    "alias": null,
+    "blurb": "Antalia-2 Mini is a single-voice Turkish text-to-speech model with 7,620,931 parameters. It reads characters and produces 48 kHz audio at 41 times real time on an Apple M5 laptop CPU (2 threads).",
+    "tags": [
+      "streaming",
+      "benchmark",
+      "speech"
+    ],
+    "code": null,
+    "abstract": "Antalia-2 Mini is a single-voice Turkish text-to-speech model with 7,620,931 parameters. It reads characters and produces 48 kHz audio at 41 times real time on an Apple M5 laptop CPU (2 threads). Its training audio came only from VoxCPM2 (the teacher), about 300 times larger, cloning one synthetic clip; automatic checks kept about 1,790 h. Fine-tuning the vocoder on the acoustic model's own mel spectrograms cut the word error rate (WER) of Whisper's transcripts from a mean of 3.89% to 1.75% at adjacent pre-release checkpoints. The teacher corrupts the start of a clip when the first word begins with ö, the student learned this, and a spoken prefix we cut from the output hides it. On the 495-sentence Freya-TR-Eval benchmark, where we tuned settings, version 1.0.1 has WER 1.09% and character error rate 0.22% on our public harness. A paired bootstrap cannot distinguish these from EMA Lightning, an 8.6M Turkish model, which scores higher on full-band UTMOS, an English-trained quality proxy. No human listening test exists. Weights, inference code and the benchmark harness are public under Apache-2.0; training code and data are not.",
+    "score": 18,
+    "matched": [
+      "text-to-speech",
+      "speech",
+      "-benchmark"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.CL",
+      "cs.SD"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.13834",
+    "title": "MusicFlux: Flexible Conditioning for Text-Guided Music Generation and Editing",
+    "authors": [
+      "Teysir Baoueb",
+      "Leonardo Boulitreau de Menezes Martins Marques",
+      "Paraskevas Stamatiadis",
+      "Ga{ë}l Richard"
+    ],
+    "year": 2026,
+    "date": "2026-11-10",
+    "category": "music",
+    "alias": null,
+    "blurb": "Music editing transforms existing recordings while preserving their original attributes.",
+    "tags": [
+      "music"
+    ],
+    "code": null,
+    "abstract": "Music editing transforms existing recordings while preserving their original attributes. Recent approaches adapt pretrained text-to-music models for tasks like inpainting, event insertion, or restoration by conditioning them with context audio. It was recently proposed for image editing to unify generation and editing by treating the source image as in-context information. However, applying this directly to music is computationally expensive due to long audio sequences. In this work, we develop MusicFlux, a text-guided music editor built on an efficient pretrained flow-matching text-to-audio model. We introduce two conditioning approaches that trade off editing performance and computational efficiency. Experiments show that both are competitive with strong baselines, with one achieving better editing quality and the other preserving the original sequence length and substantially improving computational efficiency.",
+    "score": 17,
+    "matched": [
+      "text-to-music",
+      "music generation",
+      "music"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "cs.SD",
+      "cs.AI",
+      "cs.LG",
+      "eess.SP"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "2611.13689",
+    "title": "Walrus Technical Report",
+    "authors": [
+      "Alkis Koudounas",
+      "Osamu Take",
+      "Hayato Futami",
+      "Quentin Jodelet",
+      "Emiru Tsunoo"
+    ],
+    "year": 2026,
+    "date": "2026-11-10",
+    "category": "speech",
+    "alias": null,
+    "blurb": "We present Walrus, a unified 8B speech-and-audio foundation model handling speech recognition (including code-switching and multi-talker speech), speech-to-text and speech-to-speech translation, text-to-speech, emotion recognition…",
+    "tags": [
+      "discrete tokens",
+      "multilingual",
+      "emotion",
+      "dataset"
+    ],
+    "code": null,
+    "abstract": "We present Walrus, a unified 8B speech-and-audio foundation model handling speech recognition (including code-switching and multi-talker speech), speech-to-text and speech-to-speech translation, text-to-speech, emotion recognition, audio captioning, and general audio understanding. Our main contribution is not a new architecture but a data-centric training recipe; we use a standard decoder-only backbone initialized from Gemma 4, so that gains can be traced to the data. For speech generation, Walrus predicts low-bitrate discrete speech tokens, and a lightweight token-to-waveform decoder converts them into high-fidelity audio. The recipe is a three-stage data curriculum that moves from broad multilingual data to multi-talker, code-switching, and domain-specific data. At each stage, task-aware and dataset-aware weighting balances tasks with very different token budgets and protects core skills from forgetting. Trained on over 600M samples covering more than 20 tasks and 100 languages, Walrus leads on most multilingual, multi-talker, and code-switching ASR, speech translation, and audio understanding benchmarks, outperforming both open speech language models of comparable size and dedicated task-specific models. On most benchmarks, it even matches or surpasses the $4\\times$ larger Qwen3-Omni's performance. Results suggest that data engineering is a primary driver of quality in multi-task speech and audio modeling.",
+    "score": 13,
+    "matched": [
+      "text-to-speech",
+      "speech generation",
+      "speech",
+      "-captioning",
+      "-recognition"
+    ],
+    "source": "arxiv",
+    "fetched": "2026-12-03",
+    "code_candidate": null,
+    "doi": null,
+    "venue": null,
+    "citations": null,
+    "arxiv_categories": [
+      "eess.AS",
+      "cs.CL"
+    ],
+    "status": "pending"
+  }
+]

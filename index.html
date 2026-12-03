@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Signal &amp; Noise — AI Sound Generation Papers</title>
+  <meta name="description" content="A curated library of 63 foundational papers on AI sound generation: text-to-audio, music, speech, neural codecs, vocoders, and video-to-audio." />
+  <meta name="theme-color" content="#f5f2e9" />
+  <script>
+    try {
+      if (localStorage.getItem("signal-noise-theme") === "dark") {
+        document.documentElement.dataset.theme = "dark";
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", "#080a0c");
+      }
+    } catch { /* storage may be unavailable */ }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080a0c'/%3E%3Cpath d='M5 16h3l3-8 4 16 4-12 3 4h5' fill='none' stroke='%237ee7c7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip-link" href="#library">Skip to the library</a>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-glow ambient-glow-a"></span>
+    <span class="ambient-glow ambient-glow-b"></span>
+    <span class="ambient-grid"></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" role="img">
+            <path d="M3 18h4l3.5-9 5 18 4-14 3.5 5H33" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">signal<span class="brand-amp">&amp;</span>noise</span>
+          <span class="brand-sub">AI sound papers</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#library">Library</a>
+        <a href="#about">About</a>
+        <a href="#sources">Sources</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 14.2A8.5 8.5 0 0 1 9.8 4a8.5 8.5 0 1 0 10.2 10.2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> A curated field guide · <span id="spanEyebrow">2016–2026</span></p>
+        <h1>Papers that taught machines to <em>make sound.</em></h1>
+        <p class="lede">From raw-waveform vocoders and neural codecs to text-to-music, zero-shot speech, and video-to-audio — the work that built the modern audio generation stack.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">Browse the library <span aria-hidden="true">↓</span></a>
+          <button class="btn btn-ghost" id="randomBtn" type="button">Surprise me <span aria-hidden="true">↗</span></button>
+        </div>
+        <dl class="stats">
+          <div>
+            <dt>Papers</dt>
+            <dd id="statPapers">63</dd>
+          </div>
+          <div>
+            <dt>Research areas</dt>
+            <dd>5</dd>
+          </div>
+          <div>
+            <dt>Span</dt>
+            <dd id="statSpan">2016–26</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="monitor">
+          <div class="monitor-top">
+            <span class="rec"><span class="rec-dot"></span> SIGNAL</span>
+            <span class="mono">48 kHz · NEURAL</span>
+          </div>
+          <div class="wave" id="heroWave"></div>
+          <div class="monitor-bottom">
+            <span class="mono">generating audio<span class="ellipsis">…</span></span>
+            <span class="mono" id="monitorSpan">2016 — 2026</span>
+          </div>
+          <span class="scanline"></span>
+        </div>
+        <p class="hero-note"><span class="mono">fig. 01</span> — a field recording of latent space</p>
+      </div>
+    </section>
+
+    <section class="library" id="library">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The library</p>
+            <h2>Read the source.</h2>
+          </div>
+          <p class="section-note">Every entry links to its arXiv record, with a DOI link when a published version exists. Code links point to official or author repositories where available. Summaries are editorial.</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar-row">
+            <label class="search" for="search">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/>
+                <path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              <input id="search" type="search" placeholder="Search papers, authors, methods…" autocomplete="off" spellcheck="false" aria-label="Search papers" />
+              <kbd aria-hidden="true">/</kbd>
+              <button class="search-clear" id="clearSearch" type="button" aria-label="Clear search" hidden>×</button>
+            </label>
+
+            <div class="sort-wrap">
+              <label for="sortSelect">Sort</label>
+              <div class="select-shell">
+                <select id="sortSelect">
+                  <option value="newest">Newest first</option>
+                  <option value="oldest">Oldest first</option>
+                  <option value="title">Title A–Z</option>
+                </select>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 10 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="filters" id="filters" role="group" aria-label="Filter by research area"></div>
+
+          <div class="toolbar-meta">
+            <p id="resultCount" aria-live="polite">Showing 63 papers</p>
+            <div class="toolbar-actions">
+              <button class="saved-toggle" id="ossMusicBtn" type="button" aria-pressed="false" title="Show music papers with a public code repository">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M9 18V6l9-2v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="6.5" cy="18" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="15.5" cy="16" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                </svg>
+                Open-source music <span id="ossMusicCount">7</span>
+              </button>
+              <button class="saved-toggle" id="openSourceToggle" type="button" aria-pressed="false" title="Show only papers with a public code repository">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Open source <span id="openSourceCount">35</span>
+              </button>
+              <button class="saved-toggle" id="savedToggle" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M6.5 4.5h11a1 1 0 0 1 1 1v15l-6.5-4.2L5.5 20.5v-15a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                </svg>
+                Saved <span id="savedCount">0</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid" id="grid"></div>
+
+        <div class="empty" id="empty" hidden>
+          <span class="empty-signal" aria-hidden="true">~</span>
+          <h3>No signal found.</h3>
+          <p id="emptyText">Nothing matches those filters yet.</p>
+          <button class="btn btn-ghost" id="resetBtn" type="button">Clear all filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about">
+      <div class="about-head">
+        <div>
+          <p class="eyebrow">About this index</p>
+          <h2>Sound is the new interface.</h2>
+        </div>
+        <div class="about-copy">
+          <p>AI sound generation has moved from fragile vocoders to foundation models that speak, sing, score films, and score the world around us. This index collects <span id="aboutCount">63</span> papers that mark that shift — the milestones, the architectures, and the ideas that stuck.</p>
+          <p>Read it as a map, not a ranking. Start with codecs and vocoders to understand how audio becomes tokens; then follow text-to-audio, music, and speech into the generative era.</p>
+        </div>
+      </div>
+
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <section class="sources wrap" id="sources">
+      <div class="sources-head">
+        <div>
+          <p class="eyebrow">Sources &amp; feeds</p>
+          <h2>Read the feeds.</h2>
+        </div>
+        <p class="section-note">The queue watches arXiv, then enriches with OpenAlex and Crossref. Everything else here is a manual lead worth checking during conference season. Badges show whether a source feeds the automation or needs a visit.</p>
+      </div>
+
+      <div class="sources-grid">
+        <article class="source-card">
+          <div class="source-top">
+            <h3>arXiv</h3>
+            <span class="source-badge is-live">In the queue</span>
+          </div>
+          <p>Preprints in audio, speech, music, and multimodal ML. The daily harvest queries <code>eess.AS</code>, <code>cs.SD</code>, <code>cs.CL</code>, and <code>cs.MM</code>, then filters locally for generative work.</p>
+          <div class="source-links">
+            <a href="https://export.arxiv.org/api/query?search_query=cat:eess.AS&amp;sortBy=submittedDate&amp;sortOrder=descending&amp;max_results=5">API</a>
+            <a href="https://rss.arxiv.org/rss/eess.AS">RSS</a>
+            <a href="https://export.arxiv.org/oai2">OAI-PMH</a>
+            <a href="https://arxiv.org/list/eess.AS/recent">Recent</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>OpenAlex</h3>
+            <span class="source-badge is-live">In the queue</span>
+          </div>
+          <p>Broad scholarly index used for venue, DOI, and citation enrichment. A free key is optional but raises the daily request budget.</p>
+          <div class="source-links">
+            <a href="https://api.openalex.org/works">API</a>
+            <a href="https://docs.openalex.org/">Docs</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>Crossref</h3>
+            <span class="source-badge is-live">In the queue</span>
+          </div>
+          <p>Publisher metadata and DOI registration. The fallback when a preprint has a journal or proceedings version.</p>
+          <div class="source-links">
+            <a href="https://api.crossref.org/works">API</a>
+            <a href="https://www.crossref.org/documentation/retrieve-metadata/rest-api/">Docs</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>Semantic Scholar</h3>
+            <span class="source-badge is-limited">Rate-limited</span>
+          </div>
+          <p>Citation graph and recommendations. Useful with an API key and exponential backoff; unauthenticated calls often return <code>429</code>.</p>
+          <div class="source-links">
+            <a href="https://api.semanticscholar.org/graph/v1/paper/search/bulk">API</a>
+            <a href="https://www.semanticscholar.org/">Site</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>DBLP</h3>
+            <span class="source-badge is-manual">Manual</span>
+          </div>
+          <p>Venue and author disambiguation for CS conferences and journals. No abstracts, but clean names and publication venues.</p>
+          <div class="source-links">
+            <a href="https://dblp.org/search/publ/api">API</a>
+            <a href="https://dblp.org/">Site</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>OpenReview</h3>
+            <span class="source-badge is-manual">Manual</span>
+          </div>
+          <p>ICLR, NeurIPS, and ICML submissions, reviews, and camera-ready metadata. Filter by venue before trusting a result.</p>
+          <div class="source-links">
+            <a href="https://api2.openreview.net/notes/search?term=audio%20generation&amp;limit=5">API</a>
+            <a href="https://openreview.net/">Site</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>Hugging Face Papers</h3>
+            <span class="source-badge is-manual">Trending</span>
+          </div>
+          <p>Community-ranked daily papers with project pages and code links. A discovery layer, not a comprehensive index.</p>
+          <div class="source-links">
+            <a href="https://huggingface.co/api/daily_papers">API</a>
+            <a href="https://huggingface.co/papers">Site</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>ISMIR / Zenodo</h3>
+            <span class="source-badge is-manual">Manual</span>
+          </div>
+          <p>Music-information-retrieval proceedings and artifacts. Zenodo hosts the ISMIR community with downloadable papers.</p>
+          <div class="source-links">
+            <a href="https://zenodo.org/communities/ismir/">Zenodo</a>
+            <a href="https://ismir.net/">ISMIR</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>ISCA Archive</h3>
+            <span class="source-badge is-manual">Manual</span>
+          </div>
+          <p>Interspeech and ISCA workshop proceedings, with stable pages and BibTeX for speech work.</p>
+          <div class="source-links">
+            <a href="https://www.isca-archive.org/">Archive</a>
+            <a href="https://www.isca-archive.org/interspeech_2025/index.html">Interspeech 2025</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>ACL Anthology</h3>
+            <span class="source-badge is-manual">Manual</span>
+          </div>
+          <p>ACL, EMNLP, and NAACL papers, including speech and audio work published outside arXiv.</p>
+          <div class="source-links">
+            <a href="https://aclanthology.org/">Site</a>
+            <a href="https://aclanthology.org/anthology.bib.gz">BibTeX</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>IEEE Xplore</h3>
+            <span class="source-badge is-key">Key required</span>
+          </div>
+          <p>ICASSP, TASLP, WASPAA, and other signal-processing venues. Metadata needs a free developer key; PDFs are separate.</p>
+          <div class="source-links">
+            <a href="https://developer.ieee.org/">Developer API</a>
+            <a href="https://ieeexplore.ieee.org/">Site</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>DCASE</h3>
+            <span class="source-badge is-manual">Manual</span>
+          </div>
+          <p>Sound-event and acoustic-scene research from the annual DCASE challenge, including datasets and technical reports.</p>
+          <div class="source-links">
+            <a href="https://dcase.community/">Site</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <h3>Papers with Code</h3>
+            <span class="source-badge is-retired">API retired</span>
+          </div>
+          <p>Still browsable for code links, but its old API now returns the site's HTML. Use Hugging Face Papers and arXiv comments instead.</p>
+          <div class="source-links">
+            <a href="https://paperswithcode.com/">Site</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="sources-foot">Availability checked December 2026. Google Scholar is intentionally absent: it has no official API, and scraping it violates its terms.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">signal&amp;noise</p>
+        <p class="footer-note">An independent reading list for people who listen closely.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Metadata via arXiv, OpenAlex, and Crossref. No affiliation with arXiv.</p>
+        <p>Summaries are editorial and intentionally brief. <a href="#sources">Sources</a> · <a href="#top">Back to top ↑</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="cite-dialog" id="citeDialog" aria-labelledby="citeTitle">
+    <div class="cite-head">
+      <div>
+        <p class="eyebrow">Citation</p>
+        <h3 id="citeTitle">BibTeX entry</h3>
+      </div>
+      <button class="dialog-close" id="citeClose" type="button" aria-label="Close citation dialog">×</button>
+    </div>
+    <p class="cite-note" id="citeNote">Copy this entry into your reference manager.</p>
+    <textarea id="bibtexText" readonly spellcheck="false" aria-label="BibTeX entry"></textarea>
+    <div class="cite-actions">
+      <button class="btn btn-primary" id="copyBibtex" type="button">Copy to clipboard</button>
+      <button class="btn btn-ghost" id="citeClose2" type="button">Done</button>
+    </div>
+  </dialog>
+
+  <script src="papers.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
